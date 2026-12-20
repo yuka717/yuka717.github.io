@@ -3,9 +3,301 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yuka717</title>
+  <title>Yuka717 | Premium Adult</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      color: #ffffff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1a1a1a, #111);
+      padding: 15px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      color: #ff2e63;
+      letter-spacing: 1px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      color: #ff2e63;
+    }
+
+    .hero {
+      padding: 40px 16px 25px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #ff2e63;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 15px;
+    }
+
+    /* Ana Video */
+    .main-video {
+      max-width: 900px;
+      margin: 0 auto 35px;
+      padding: 0 12px;
+    }
+
+    .main-video .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .main-video iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 22px;
+      margin: 25px 0 15px;
+      color: #ff2e63;
+    }
+
+    .page-info {
+      text-align: center;
+      color: #888;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    /* Video Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+      max-width: 1200px;
+      margin: 0 auto 25px;
+      padding: 0 12px;
+    }
+
+    .video-card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: 1px solid #2a2a2a;
+      cursor: pointer;
+    }
+
+    .video-card:hover {
+      transform: translateY(-4px);
+      border-color: #ff2e63;
+    }
+
+    .video-card .thumb-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      background: #111;
+    }
+
+    .video-card iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .video-info {
+      padding: 12px 14px;
+    }
+
+    .video-info h4 {
+      font-size: 15px;
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .video-info span {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* Pagination */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+      padding: 15px 12px;
+    }
+
+    .pagination button {
+      background: #1a1a1a;
+      color: #ccc;
+      border: 1px solid #333;
+      padding: 9px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: 0.25s;
+      min-width: 40px;
+    }
+
+    .pagination button:hover:not(:disabled) {
+      background: #ff2e63;
+      color: #fff;
+      border-color: #ff2e63;
+    }
+
+    .pagination button.active {
+      background: #ff2e63;
+      color: #fff;
+      border-color: #ff2e63;
+      font-weight: 600;
+    }
+
+    .pagination button:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 22px 16px;
+      border-top: 1px solid #222;
+      color: #777;
+      font-size: 13px;
+    }
+
+    /* Mobil */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 24px;
+      }
+      nav {
+        gap: 12px;
+      }
+      nav a {
+        font-size: 13px;
+      }
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Site yakında açılacak</h1>
-</body>
-</html>
+
+  <header>
+    <div class="logo" onclick="goToPage(1)">YUKA717</div>
+    <nav>
+      <a href="#" onclick="goToPage(1); return false;">Ana Sayfa</a>
+      <a href="#videos">Videolar</a>
+      <a href="#">Kategoriler</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Yuka717 Premium</h1>
+    <p>Özel seçilmiş yüksek kaliteli içerikler</p>
+  </section>
+
+  <!-- Ana Video -->
+  <div class="main-video">
+    <div class="video-wrapper">
+      <iframe 
+        src="https://www.pornhub.com/embed/69babc54e5f1f" 
+        allowfullscreen 
+        allow="autoplay; encrypted-media; picture-in-picture"
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <h2 class="section-title" id="videos">Daha Fazla Video</h2>
+  <div class="page-info" id="pageInfo"></div>
+
+  <div class="video-grid" id="videoGrid">
+    <!-- Videolar JavaScript ile yüklenecek -->
+  </div>
+
+  <div class="pagination" id="pagination"></div>
+
+  <footer>
+    <p>© 2025 Yuka717 • 18+ Only</p>
+  </footer>
+
+  <script>
+    const videos = [
+      { src: "https://www.pornhub.com/embed/69babc54e5f1f", title: "Öne Çıkan Premium Video", desc: "Premium Content" },
+      { src: "https://www.pornhub.com/embed/648719015", title: "Sıcak ve Çekici Performans", desc: "HD Kalite" },
+      { src: "https://www.pornhub.com/embed/ph5af5fef7c2aa7", title: "Genç Kızlar Birlikte", desc: "Popüler" },
+      { src: "https://www.pornhub.com/embed/ph5f75b0f4b18e3", title: "Tutkulu Anlar", desc: "Premium" },
+      { src: "https://www.pornhub.com/embed/1331683002", title: "Asyalı Güzellik", desc: "Exclusive" },
+      { src: "https://www.pornhub.com/embed/ph56f30417aa9e2", title: "Büyük Göğüsler Şov", desc: "HD" },
+      { src: "https://www.pornhub.com/embed/ph56c6114abd99a", title: "Sevgiliyle Ateşli Anlar", desc: "Amateur" },
+      { src: "https://www.pornhub.com/embed/ph572716d15a111", title: "Gece Keyfi", desc: "Premium" },
+      { src: "https://www.pornhub.com/embed/69babc54e5f1f", title: "Derin Bağlantı", desc: "Featured" },
+      { src: "https://www.pornhub.com/embed/648719015", title: "Yavaş ve Tutkulu", desc: "HD Kalite" },
+      { src: "https://www.pornhub.com/embed/ph5af5fef7c2aa7", title: "Arkadaşlar Arasında", desc: "Popüler" },
+      { src: "https://www.pornhub.com/embed/ph5f75b0f4b18e3", title: "Sabah Keyfi", desc: "Premium" },
+      { src: "https://www.pornhub.com/embed/1331683002", title: "Doğu Rüzgarı", desc: "Exclusive" },
+      { src: "https://www.pornhub.com/embed/ph56f30417aa9e2", title: "Vücut Şovu", desc: "HD" },
+      { src: "https://www.pornhub.com/embed/ph56c6114abd99a", title: "Evde Ateş", desc: "Amateur" },
+      { src: "https://www.pornhub.com/embed/ph572716d15a111", title: "Gece Yarısı", desc: "Premium" },
+      { src: "https://www.pornhub.com/embed/69babc54e5f1f", title: "Özel Seçki 1", desc: "Featured" },
+      { src: "https://www.pornhub.com/embed/648719015", title: "Yumuşak Dokunuşlar", desc: "HD Kalite" },
+      { src: "https://www.pornhub.com/embed/ph5af5fef7c2aa7", title: "Genç ve Cesur", desc: "Popüler" },
+      { src: "https://www.pornhub.com/embed/
